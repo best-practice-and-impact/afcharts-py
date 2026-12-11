@@ -2,7 +2,19 @@
 
 Thank you for considering contributing to this project! We welcome contributions from the community and are grateful for your support.
 
-When contributing to this repository, please first discuss the change you wish to make via GitHub Issues, email, or any other method with the owners before making a change.
+## Who can contribute
+
+Anyone can [create an issue](#reporting-issues) to report a bug or suggest a feature.
+
+To create a pull request, you must first be added as a collaborator. For copyright and security reasons, **access will only be granted to current UK civil servants**. To request write access, email [nick.henden@ukhsa.gov.uk](mailto:nick.henden@ukhsa.gov.uk) from your work email address and include your GitHub username.
+
+`afcharts-py` is maintained by the [Presentation Champions Python tools group](https://analysisfunction.civilservice.gov.uk/government-statistical-service-and-statistician-group/champion-networks/presentation-champions/#data-visualisation-tools-python). To join the group and receive invites to our quarterly meetings, use the same email address.
+
+## Before you make a change
+
+All changes should be associated with a GitHub Issue. If an issue doesn't already exist, create one by following the steps in [Reporting Issues](#reporting-issues).
+
+Please discuss the change you wish to make with the owners, via the GitHub Issue, before making it.
 
 ## Community Guidelines
 
@@ -40,7 +52,7 @@ format for documenting features using docstrings.
 
 ## Submitting Pull Requests
 
-We welcome pull requests! To submit a pull request:
+Pull requests can only be created by collaborators (see [Who can contribute](#who-can-contribute)), and each should be linked to a GitHub Issue. To submit a pull request:
 
 1. Branch from the `dev` branch.
 2. Ensure your code follows the coding standards outlined below.
@@ -49,7 +61,7 @@ We welcome pull requests! To submit a pull request:
 5. Ensure all tests pass.
 6. Ensure all pre-commit checks pass. See the instructions for installing and using pre-commit below.
 7. Once you are ready for review please open a pull request to the
-`dev` branch with a clear description of your changes and a title following the conventional-commit format (see below).
+`dev` branch with a link to the GitHub Issue, a clear description of your changes, and a title following the conventional-commit format (see below).
 8. You may merge the Pull Request into dev once it has been approved by at least one maintainer.
 
 ### Conventional commit PR titles
